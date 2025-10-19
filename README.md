@@ -1,16 +1,5 @@
-# islam_society
+# HomePage
+<img width="464" height="1046" alt="Screenshot 2025-10-19 185221" src="https://github.com/user-attachments/assets/f30a04b1-76d7-46f6-ab87-962b4fd451e0" />
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Setting Page
+<img width="470" height="1037" alt="Screenshot 2025-10-19 185232" src="https://github.com/user-attachments/assets/b20017f1-1685-49ea-90dd-7ecb89be34b9" />
